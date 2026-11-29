@@ -1,6 +1,6 @@
 # Hi, I'm Sakshi Tapkir
 
-**Information Systems student at Northeastern University · Boston, MA**<br>
+**Computer Software Engineering student at Northeastern University · Boston, MA**<br>
 Software Engineer · Backend · Full-Stack · AI/ML
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sakshitapkir13-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshitapkir13)
