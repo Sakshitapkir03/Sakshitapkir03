@@ -1,29 +1,44 @@
-**Hi my name is Sakshi Tapkir**
+# Hi, I'm Sakshi Tapkir
 
-**Information Systems student at Northeastern University, Boston, MA**
+**Information Systems student at Northeastern University · Boston, MA**<br>
+Software Engineer · Backend · Full-Stack · AI/ML
 
-Hello, my name is Sakshi and I am a IS student at Northeastern University! <br> I enjoy diving into a variety of domains within computer science, such as software development and AI/ML. My goal is to not only work towards being the best at what I do, but to also contribute to building a future where technology serves humanity in innovative and ethical ways, making a positive impact on society's challenges and improving the quality of life for people around the world.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sakshitapkir13-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshitapkir13)
+[![Email](https://img.shields.io/badge/Email-sakshitapkir03%40gmail.com-333333?style=flat&logo=gmail&logoColor=white)](mailto:sakshitapkir03@gmail.com)
+![Location](https://img.shields.io/badge/Location-Boston%2C_MA-555555?style=flat)
 
-🌎 Boston, MA
+---
 
-**Technologies & Tools**
+### About me
 
-Languages: Java, Python, JavaScript, C++, Golang, TypeScript, SQL <br>
-Frontend: React.js, Next.js, Angular.js, Figma, HTML, CSS <br>
-Backend: Spring Boot, Node.js, Express.js, Hibernate ORM, REST APIs, OAuth, Kafka, Flask, WebSockets <br>
-Databases: MySQL, PostgreSQL, MongoDB, Supabase, Redis <br>
-Cloud & DevOps: AWS (S3, EC2), GCP, Docker, Kubernetes, Vercel, GitHub Actions, CI/CD, Git, Jira, Jenkins <br>
-AI & ML: PyTorch, LangChain, LangGraph, OpenAI API, FAISS, RAG, LLM, Supabase Vector Store <br>
-Testing: JUnit, Selenium, Unit Testing, Integration Testing <br>
+I build backend systems, full-stack applications, and AI-powered products, with a focus on technology that serves people in innovative and ethical ways. I enjoy working in large production codebases.
 
-**Education**
+### Open source contributions
 
-Northeastern University, Master's in Information Systems <br>
-Coursework: Application Engineering and Design, Web Design and User Experience, Web Development Tools and Methods, Database Management and Database Design
+I contribute to open source AI and developer tooling, including [NVIDIA NeMo-Relay](https://github.com/NVIDIA/NeMo-Relay).
 
-Savitribai Phule Pune University, Bachelors of Science in Computer Science <br>
-Coursework: Data Structures and Algorithms, Object Oriented Programming, Operating Systems, Computer Networks, Machine Learning, Artificial Intelligence
+**[Browse my catalog of merged pull requests →](https://github.com/search?q=is%3Apr+author%3ASakshitapkir03+is%3Amerged+-user%3ASakshitapkir03&type=pullrequests)**
 
-✉️ You can contact me at <br> sakshitapkir03@gmail.com and[ Linkedin](linkedin.com/in/sakshitapkir13)
+### Technologies & tools
 
+| | |
+|---|---|
+| **Languages** | Java · Python · JavaScript · TypeScript · C++ · Golang · SQL |
+| **Frontend** | React.js · Next.js · Angular.js · HTML · CSS · Figma |
+| **Backend** | Spring Boot · Node.js · Express.js · Flask · Hibernate ORM · REST APIs · OAuth · Kafka · WebSockets |
+| **Databases** | MySQL · PostgreSQL · MongoDB · Redis · Supabase |
+| **AI & ML** | PyTorch · LangChain · LangGraph · OpenAI API · RAG · LLMs · FAISS · Supabase Vector Store |
+| **Cloud & DevOps** | AWS (S3, EC2) · GCP · Docker · Kubernetes · Vercel · GitHub Actions · Jenkins · CI/CD · Git · Jira |
+| **Testing** | JUnit · Selenium · Unit Testing · Integration Testing |
 
+### Education
+
+**Northeastern University** · Master of Science in Information Systems<br>
+<sub>Coursework: Application Engineering and Design · Web Design and User Experience · Web Development Tools and Methods · Database Management and Database Design</sub>
+
+**Savitribai Phule Pune University** · Bachelor of Science in Computer Science<br>
+<sub>Coursework: Data Structures and Algorithms · Object Oriented Programming · Operating Systems · Computer Networks · Machine Learning · Artificial Intelligence</sub>
+
+---
+
+Thanks for stopping by. Reach me at [sakshitapkir03@gmail.com](mailto:sakshitapkir03@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/sakshitapkir13).
